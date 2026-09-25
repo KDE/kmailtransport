@@ -125,6 +125,8 @@ if(TARGET KF6::Wallet)
     target_link_libraries(KPim6MailTransport PRIVATE KF6::Wallet)
 endif()
 
+add_subdirectory(qml)
+
 set_target_properties(
     KPim6MailTransport
     PROPERTIES

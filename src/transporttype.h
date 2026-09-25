@@ -19,6 +19,15 @@ class TransportManager;
 class TransportTypePrivate;
 
 /*!
+  \qmltype transportType
+  \inqmlmodule org.kde.mailtransport
+  \nativetype MailTransport::TransportType
+  \brief Describes an available mail transport type to QML.
+
+  This value is returned by MailTransport::TransportManager and is not
+  constructed directly from QML.
+*/
+/*!
   \class MailTransport::TransportType
   \inmodule KMailTransport
   \inheaderfile MailTransport/TransportType
