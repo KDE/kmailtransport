@@ -241,7 +241,12 @@ install(
     NAMESPACE KPim6::
 )
 
-ecm_generate_qdoc(KPim6MailTransport kmailtransport.qdocconf)
+ecm_generate_qdoc(KPim6MailTransport kmailtransport.qdocconf
+    HEADERS
+        ${MAILTRANSPORT_FILES}
+        widgets/transportconfigwidget_p.h
+        kmailtransport_qdocmoduleheader.h
+)
 
 add_subdirectory(plugins/smtp)
 
