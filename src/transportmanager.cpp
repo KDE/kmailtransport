@@ -28,6 +28,7 @@
 #include <KConfigGroup>
 #include <KLocalizedString>
 #include <KMessageBox>
+#include <kconfig_version.h>
 #include <qt6keychain/keychain.h>
 
 using namespace Qt::Literals::StringLiterals;
@@ -424,7 +425,11 @@ void TransportManagerPrivate::writeConfig()
 {
     KConfigGroup group(config, u"General"_s);
     group.writeEntry("default-transport", defaultTransportId);
+#if KCONFIG_VERSION >= QT_VERSION_CHECK(6, 33, 0)
+    config->syncNow();
+#else
     config->sync();
+#endif
     q->emitChangesCommitted();
 }
 
