@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: kmailtransport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:53+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2025-08-03 11:59+0530\n"
 "Last-Translator: Kishore G <kishore96@gmail.com>\n"
 "Language-Team: Tamil <kde-i18n-doc@kde.org>\n"
@@ -504,24 +504,24 @@ msgstr "கடவுச்சொலை நினைவில் கொள்ள�
 msgid "The outgoing account \"%1\" is not correctly configured."
 msgstr "\"%1\" எனும் அஞ்சனுப்பும் கணக்கு சரியாக அமைக்கப்படவில்லை."
 
-#: transportmanager.cpp:221
+#: transportmanager.cpp:222
 #, kde-format
 msgid "You must create an outgoing account before sending."
 msgstr "அஞ்சலனுப்புமுன் அஞ்சலனுப்பு கணக்கை உருவாக்க வேண்டும்."
 
-#: transportmanager.cpp:222
+#: transportmanager.cpp:223
 #, kde-format
 msgctxt "@title:window"
 msgid "Create Account Now?"
 msgstr "கணக்கை இப்போது உருவாக்கலாமா?"
 
-#: transportmanager.cpp:223
+#: transportmanager.cpp:224
 #, kde-format
 msgctxt "@action:button"
 msgid "Create Account Now"
 msgstr "கணக்கை இப்போது உருவாக்கு"
 
-#: transportmanager.cpp:601
+#: transportmanager.cpp:606
 #, kde-format
 msgid ""
 "The following mail transports store their passwords in an unencrypted "
@@ -532,19 +532,19 @@ msgid ""
 "Do you want to migrate your passwords to KWallet?"
 msgstr ""
 
-#: transportmanager.cpp:608
+#: transportmanager.cpp:613
 #, kde-format
 msgctxt "@title:window"
 msgid "Question"
 msgstr "கேள்வி"
 
-#: transportmanager.cpp:609
+#: transportmanager.cpp:614
 #, kde-format
 msgctxt "@action:button"
 msgid "Migrate"
 msgstr "மாற்று"
 
-#: transportmanager.cpp:610
+#: transportmanager.cpp:615
 #, kde-format
 msgctxt "@action:button"
 msgid "Keep"

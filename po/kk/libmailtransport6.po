@@ -6,7 +6,7 @@ msgid ""
 msgstr ""
 "Project-Id-Version: \n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
-"POT-Creation-Date: 2026-10-20 00:53+0000\n"
+"POT-Creation-Date: 2026-12-06 01:08+0000\n"
 "PO-Revision-Date: 2013-09-20 03:53+0600\n"
 "Last-Translator: Sairan Kikkarin <sairan@computer.org>\n"
 "Language-Team: Kazakh <kde-i18n-doc@kde.org>\n"
@@ -534,26 +534,26 @@ msgstr "Парольді сақтамау"
 msgid "The outgoing account \"%1\" is not correctly configured."
 msgstr "\"%1\" жіберетін тіркелгі дұрыс бапталмаған."
 
-#: transportmanager.cpp:221
+#: transportmanager.cpp:222
 #, kde-format
 msgid "You must create an outgoing account before sending."
 msgstr "Жіберуінің алдында шығыс пошта тіркелгісін құру керек."
 
-#: transportmanager.cpp:222
+#: transportmanager.cpp:223
 #, fuzzy, kde-format
 #| msgid "Create Account Now?"
 msgctxt "@title:window"
 msgid "Create Account Now?"
 msgstr "Тіркелгіні қазір құрасыз ба?"
 
-#: transportmanager.cpp:223
+#: transportmanager.cpp:224
 #, fuzzy, kde-format
 #| msgid "Create Account Now"
 msgctxt "@action:button"
 msgid "Create Account Now"
 msgstr "Қазір құру"
 
-#: transportmanager.cpp:601
+#: transportmanager.cpp:606
 #, kde-format
 msgid ""
 "The following mail transports store their passwords in an unencrypted "
@@ -570,21 +570,21 @@ msgstr ""
 "Әмиян құпиялы деректі мықтылап шифрланған файлда сақтайды.\n"
 "Парольдеріңізді KWallet-ке көшірмексіз бе?"
 
-#: transportmanager.cpp:608
+#: transportmanager.cpp:613
 #, fuzzy, kde-format
 #| msgid "Question"
 msgctxt "@title:window"
 msgid "Question"
 msgstr "Сұрақ"
 
-#: transportmanager.cpp:609
+#: transportmanager.cpp:614
 #, fuzzy, kde-format
 #| msgid "Migrate"
 msgctxt "@action:button"
 msgid "Migrate"
 msgstr "Көшу"
 
-#: transportmanager.cpp:610
+#: transportmanager.cpp:615
 #, fuzzy, kde-format
 #| msgid "Keep"
 msgctxt "@action:button"
