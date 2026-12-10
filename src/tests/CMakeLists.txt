@@ -11,7 +11,6 @@ target_link_libraries(
     KPim6MailTransport
     Qt::Widgets
     KF6::I18n
-    KF6::ConfigGui
     KF6::CoreAddons
 )
 
@@ -22,7 +21,6 @@ target_link_libraries(
     servertest
     KPim6MailTransport
     KF6::I18n
-    KF6::ConfigGui
     Qt::Widgets
 )
 
@@ -37,7 +35,6 @@ target_link_libraries(
     addtransportdialogng_gui
     KPim6MailTransport
     KF6::I18n
-    KF6::ConfigGui
     Qt::Widgets
 )
 
@@ -48,7 +45,6 @@ target_link_libraries(
     transportcombobox_gui
     KPim6MailTransport
     KF6::I18n
-    KF6::ConfigGui
     Qt::Widgets
 )
 
