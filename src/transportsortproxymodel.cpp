@@ -39,15 +39,9 @@ bool TransportSortProxyModel::enablePlasmaActivities() const
 void TransportSortProxyModel::setEnablePlasmaActivities(bool newEnablePlasmaActivities)
 {
     if (mEnablePlasmaActivities != newEnablePlasmaActivities) {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mEnablePlasmaActivities = newEnablePlasmaActivities;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
     }
 }
 
@@ -62,15 +56,9 @@ void TransportSortProxyModel::setTransportActivitiesAbstract(TransportActivities
         if (mTransportActivitiesAbstract) {
             disconnect(mTransportActivitiesAbstract, &TransportActivitiesAbstract::activitiesChanged, this, &TransportSortProxyModel::slotInvalidateFilter);
         }
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         beginFilterChange();
-#endif
         mTransportActivitiesAbstract = newTransportActivitiesAbstract;
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
         endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-        invalidateFilter();
-#endif
         if (mTransportActivitiesAbstract) {
             connect(mTransportActivitiesAbstract, &TransportActivitiesAbstract::activitiesChanged, this, &TransportSortProxyModel::slotInvalidateFilter);
         }
@@ -79,12 +67,8 @@ void TransportSortProxyModel::setTransportActivitiesAbstract(TransportActivities
 
 void TransportSortProxyModel::slotInvalidateFilter()
 {
-#if QT_VERSION >= QT_VERSION_CHECK(6, 10, 0)
     beginFilterChange();
     endFilterChange(QSortFilterProxyModel::Direction::Rows);
-#else
-    invalidateFilter();
-#endif
 }
 
 #include "moc_transportsortproxymodel.cpp"
