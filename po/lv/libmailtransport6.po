@@ -6,13 +6,14 @@
 # Maris Nartiss <maris.kde@gmail.com>, 2008, 2009.
 # Viesturs Zariņš <viesturs.zarins@mii.lu.lv>, 2009.
 # SPDX-FileCopyrightText: 2024, 2025 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: libmailtransport\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-12-06 01:08+0000\n"
-"PO-Revision-Date: 2025-08-21 12:58+0300\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +25,7 @@ msgstr ""
 
 #, kde-format
 msgid "Unnamed"
-msgstr "Pārdēvēt"
+msgstr "Nenosaukts"
 
 #. i18n: ectx: label, entry (id), group (Transport $(transportId))
 #: mailtransport.kcfg:12
@@ -95,7 +96,7 @@ msgid ""
 "A command to run locally, prior to sending email. This can be used to set up "
 "SSH tunnels, for example. Leave it empty if no command should be run."
 msgstr ""
-"Komanda, ko izpildīt lokāli pirms pasta nosūtīšanas. To var izmantot lai, "
+"Komanda, ko izpildīt lokāli pirms pasta nosūtīšanas. To var izmantot, lai, "
 "piemēram, atvērtu SSH tuneli. Atstājiet tukšu, ja nav nepieciešams palaist "
 "komandas."
 
@@ -195,7 +196,7 @@ msgid ""
 "server. This is useful when your system's hostname may not be set correctly "
 "or to mask your system's true hostname."
 msgstr ""
-"Atzīmējiet šo iespēju, lai, identificējot jūsu pasta serveri, izmantotu "
+"Atzīmējiet šo iespēju, lai, identificējoties pasta serverim, izmantotu "
 "pielāgotu datora nosaukumu. Tas ir lietderīgi, ja jūsu sistēmas datora "
 "nosaukums nav korekts vai lai slēptu jūsu sistēmas reālo datora nosaukumu."
 
@@ -212,9 +213,9 @@ msgid ""
 "Check this option to use a custom sender address when identifying to the "
 "mail server. If not checked, the address from the identity is used."
 msgstr ""
-"Atzīmējiet šo iespēju, lai izmantotu noklusējuma nosūtītāja adresi, "
-"identificējoties ar pasta serveri. Ja to neatzīmējat, tiks izmantota "
-"identifikācijas adrese."
+"Atzīmējiet šo iespēju, lai, identificējoties pasta serverim, izmantotu "
+"pielāgotu nosūtītāja adresi. Ja to neatzīmējat, tiks izmantota identitātes "
+"adrese."
 
 #. i18n: ectx: whatsthis, entry (senderOverwriteAddress), group (Transport $(transportId))
 #: mailtransport.kcfg:109
@@ -299,7 +300,7 @@ msgstr "Konfigurēt kontu"
 #, kde-format
 msgctxt "general smtp settings"
 msgid "General"
-msgstr "Pamata"
+msgstr "Vispārīgi"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget)
 #: plugins/smtp/smtpsettings.ui:43
@@ -342,7 +343,7 @@ msgstr "&Saglabāt SMTP paroli"
 #, kde-format
 msgctxt "advanced smtp settings"
 msgid "Advanced"
-msgstr "Paplašināti"
+msgstr "Papildu"
 
 #. i18n: ectx: property (text), widget (KTitleWidget, ktitlewidget_2)
 #: plugins/smtp/smtpsettings.ui:156
@@ -408,7 +409,7 @@ msgstr "SMTP iestatījumi"
 #: plugins/smtp/smtpsettings.ui:306
 #, kde-format
 msgid "Hostna&me:"
-msgstr "&Datora nosaukums"
+msgstr "&Datora nosaukums:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_2)
 #: plugins/smtp/smtpsettings.ui:332
@@ -457,7 +458,7 @@ msgstr "Pirmskomanda avarēja."
 #: precommandjob.cpp:96
 #, kde-format
 msgid "The precommand exited with code %1."
-msgstr "Primskomanda izslēdzās ar kodu %1."
+msgstr "Pirmskomanda beidza darbu ar kodu %1."
 
 #: transport.cpp:85
 #, kde-format
@@ -470,7 +471,7 @@ msgstr "%1 #%2"
 #, kde-format
 msgctxt "Authentication method"
 msgid "Clear text"
-msgstr "Notīrīt tekstu"
+msgstr "Atklāts teksts"
 
 #: transport.cpp:139
 #, kde-format
@@ -498,8 +499,8 @@ msgstr ""
 "„QKeychain“ neatrada aizmugursistēmu paroļu uzglabāšanai. Ir stingri "
 "ieteicams paroļu pārvaldīšanai izmantot drošu aizmugursistēmu.\n"
 "Tomēr, ja tas nav iespējams, paroles var uzglabāt arī konfigurācijas datnē. "
-"Tajā paroles glabājas slēptā formātā, tomēr tas nav uzskatāms par drošu pret "
-"atšifrēšanu, ja tam ir piekļūts klāt.\n"
+"Tajā paroles glabājas slēptā formātā, tomēr, ja kāds piekļūst konfigurācijas "
+"datnei, tās nav uzskatāmas par drošām pret atšifrēšanu.\n"
 "Vai vēlaties paroli serverim „%1“ glabāt konfigurācijas datnē?"
 
 #: transport.cpp:223
@@ -611,7 +612,7 @@ msgstr "Nosaukums:"
 #: ui/addtransportdialog.ui:48
 #, kde-format
 msgid "Make this the default outgoing account"
-msgstr "Padarīt šo par noklusējuma izejošo vēstuļu kontu."
+msgstr "Padarīt šo par noklusējuma izejošo vēstuļu kontu"
 
 #. i18n: ectx: property (text), widget (QLabel, descLabel)
 #: ui/addtransportdialog.ui:61
@@ -653,19 +654,19 @@ msgstr "&Pievienot…"
 #: ui/transportmanagementwidgetng.ui:56
 #, kde-format
 msgid "&Rename"
-msgstr "Pā&rdēvēt:"
+msgstr "Pā&rdēvēt"
 
 #. i18n: ectx: property (text), widget (QPushButton, defaultButton)
 #: ui/transportmanagementwidgetng.ui:76
 #, kde-format
 msgid "&Set as Default"
-msgstr "&Iestatīt par noklusējuma"
+msgstr "&Iestatīt par noklusējumu"
 
 #. i18n: ectx: property (text), widget (QCheckBox, transportOnCurrentActivity)
 #: ui/transportmanagementwidgetng.ui:83
 #, kde-format
 msgid "Show only transports on current activity"
-msgstr "Rādīt tikai transportus pašreizējā aktivitātē"
+msgstr "Rādīt tikai pašreizējās aktivitātes transportus"
 
 #: widgets/addtransportdialogng.cpp:98
 #, kde-format
