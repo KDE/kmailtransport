@@ -264,25 +264,25 @@ void SmtpJobPrivate::doLogin()
     login->setPassword(passwd);
     switch (q->transport()->authenticationType()) {
     case TransportBase::EnumAuthenticationType::PLAIN:
-        login->setPreferedAuthMode(KSmtp::LoginJob::Plain);
+        login->setPreferredAuthMode(KSmtp::LoginJob::Plain);
         break;
     case TransportBase::EnumAuthenticationType::LOGIN:
-        login->setPreferedAuthMode(KSmtp::LoginJob::Login);
+        login->setPreferredAuthMode(KSmtp::LoginJob::Login);
         break;
     case TransportBase::EnumAuthenticationType::CRAM_MD5:
-        login->setPreferedAuthMode(KSmtp::LoginJob::CramMD5);
+        login->setPreferredAuthMode(KSmtp::LoginJob::CramMD5);
         break;
     case TransportBase::EnumAuthenticationType::XOAUTH2:
-        login->setPreferedAuthMode(KSmtp::LoginJob::XOAuth2);
+        login->setPreferredAuthMode(KSmtp::LoginJob::XOAuth2);
         break;
     case TransportBase::EnumAuthenticationType::DIGEST_MD5:
-        login->setPreferedAuthMode(KSmtp::LoginJob::DigestMD5);
+        login->setPreferredAuthMode(KSmtp::LoginJob::DigestMD5);
         break;
     case TransportBase::EnumAuthenticationType::NTLM:
-        login->setPreferedAuthMode(KSmtp::LoginJob::NTLM);
+        login->setPreferredAuthMode(KSmtp::LoginJob::NTLM);
         break;
     case TransportBase::EnumAuthenticationType::GSSAPI:
-        login->setPreferedAuthMode(KSmtp::LoginJob::GSSAPI);
+        login->setPreferredAuthMode(KSmtp::LoginJob::GSSAPI);
         break;
     default:
         qCWarning(MAILTRANSPORT_SMTP_LOG) << "Unknown authentication mode" << q->transport()->authenticationTypeString();
@@ -298,9 +298,9 @@ void SmtpJob::startSendJob()
 {
     auto send = new KSmtp::SendJob(d->session);
     send->setFrom(sender());
-    send->setTo(to());
-    send->setCc(cc());
-    send->setBcc(bcc());
+    send->addRecipients(to());
+    send->addRecipients(cc());
+    send->addRecipients(bcc());
     send->setData(data());
     send->setDeliveryStatusNotification(deliveryStatusNotification());
 
